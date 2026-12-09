@@ -4,17 +4,16 @@
 
   <img src="assets/pixel-header.gif" alt="Nishchayanand Patil — Full-Stack Engineer, UI/UX Designer and Cybersecurity. Open for opportunities." width="100%" />
 
-  <img src="https://readme-typing-svg.demolab.com/?font=Share+Tech+Mono&amp;size=17&amp;duration=3500&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=740&amp;height=38&amp;lines=FULL-STACK+ENGINEER+%2B+UI%2FUX+DESIGNER%3BCYBERSECURITY%3A+Anti-SQLi+%7C+CSRF+Defense+%7C+Access+Control%3BGATE+2026+QUALIFIED+%E2%80%94+CS+%26+DA%3BSTATUS%3A+AVAILABLE+FOR+OPPORTUNITIES%3BBUILDING+SECURE+%26+INTUITIVE+WEB+SYSTEMS" alt="Full-stack engineer; cybersecurity; GATE 2026 CS and DA qualified; open for opportunities; building secure and intuitive web systems" width="740" />
+  <img src="assets/pixel-status.gif" alt="Full-stack engineer; cybersecurity: Anti-SQLi, CSRF Defense, Access Control; GATE 2026 CS and DA qualified; open for opportunities; building secure and intuitive web systems" width="100%" />
 
-  <a href="https://www.linkedin.com/in/nishchayanand-patil-433254410/"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=flat-square&amp;labelColor=0B1020&amp;logo=linkedin&amp;logoColor=A78BFA" alt="LinkedIn" /></a>
-  <a href="https://github.com/Nishchayanand-Patil"><img src="https://img.shields.io/badge/GitHub-0B1020?style=flat-square&amp;labelColor=0B1020&amp;logo=github&amp;logoColor=A78BFA" alt="GitHub" /></a>
-  <a href="mailto:nishchay.a.patil@gmail.com"><img src="https://img.shields.io/badge/Email-0B1020?style=flat-square&amp;labelColor=0B1020&amp;logo=gmail&amp;logoColor=A78BFA" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/nishchayanand-patil-433254410/"><img src="assets/badge-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://github.com/Nishchayanand-Patil"><img src="assets/badge-github.svg" alt="GitHub" /></a>
+  <a href="mailto:nishchay.a.patil@gmail.com"><img src="assets/badge-email.svg" alt="Email" /></a>
 
   <br/>
 
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-86EFAC?style=flat-square&amp;labelColor=0B1020" alt="STATUS: OPEN TO WORK" />
-  <img src="https://img.shields.io/badge/LOCATION-Nagpur%2C%20India-A78BFA?style=flat-square&amp;labelColor=0B1020" alt="LOCATION: Nagpur, India" />
-  <img src="https://komarev.com/ghpvc/?username=Nishchayanand-Patil&amp;label=PROFILE+VIEWS&amp;color=A78BFA&amp;style=flat-square" alt="Profile views" />
+  <img src="assets/badge-status.svg" alt="STATUS: OPEN TO WORK" />
+  <img src="assets/badge-location.svg" alt="LOCATION: Nagpur, India" />
 
   <br/>
 
@@ -28,10 +27,10 @@
 
 <div align="center">
 
-  <img src="https://img.shields.io/badge/B.Tech-Computer%20Science-A78BFA?style=flat-square&amp;labelColor=0B1020" alt="B.Tech: Computer Science" />
-  <img src="https://img.shields.io/badge/CGPA-7.62-67E8F9?style=flat-square&amp;labelColor=0B1020" alt="CGPA: 7.62" />
-  <img src="https://img.shields.io/badge/GATE%202026-CS%20%26%20DA%20QUALIFIED-86EFAC?style=flat-square&amp;labelColor=0B1020" alt="GATE 2026: CS & DA QUALIFIED" />
-  <img src="https://img.shields.io/badge/INTERNSHIPS-3%20COMPLETED-A78BFA?style=flat-square&amp;labelColor=0B1020" alt="INTERNSHIPS: 3 COMPLETED" />
+  <img src="assets/badge-degree.svg" alt="B.Tech: Computer Science" />
+  <img src="assets/badge-cgpa.svg" alt="CGPA: 7.62" />
+  <img src="assets/badge-gate.svg" alt="GATE 2026: CS & DA QUALIFIED" />
+  <img src="assets/badge-internships.svg" alt="INTERNSHIPS: 3 COMPLETED" />
 
 </div>
 
@@ -67,7 +66,7 @@
 ## 02 // Tech Loadout
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,linux,opencv,figma&amp;perline=9&amp;theme=dark" alt="Python, Java, C, C++, HTML, CSS, Linux, OpenCV, Figma" />
+  <img src="assets/pixel-tech.svg" alt="Python, Java, C, C++, HTML, CSS, SQL, Linux, OpenCV, Figma" width="100%" />
 </div>
 
 | `MODULE` | `TOOLS & SKILLS` |
@@ -121,15 +120,17 @@
 | ▣ **Linux & SQL** | Practitioner |
 | ▣ **3 Internships** | Full-Stack · Data · Science · Multi-domain experience |
 
-<details>
-<summary><b>▣ GitHub trophy vault</b> · expand trophies</summary>
-<br/>
+### ▣ GitHub Trophy Vault
+
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Nishchayanand-Patil&amp;theme=tokyonight&amp;no-bg=true&amp;no-frame=true&amp;row=2&amp;column=4&amp;margin-w=10&amp;margin-h=8" alt="GitHub profile trophies" width="100%" />
+  <img src="assets/github-trophies.svg" alt="GitHub milestones: public repositories, stars, followers and pull request reviews" width="100%" />
 </div>
-</details>
 
 ## 05 // Active Research
+
+<div align="center">
+  <img src="assets/pixel-research.gif" alt="Animated research roadmap: advanced web security 80%, data engineering 60%, geospatial analysis 50%, machine learning and computer vision 70%" width="100%" />
+</div>
 
 | `PROTOCOL` | `PROGRESS` | `STATUS` |
 | :--- | :--- | :--- |
@@ -139,7 +140,7 @@
 | Machine Learning & CV | `███████░░░` **70%** | Active study |
 
 <details>
-<summary><b>▣ Research modules</b> · expand learning roadmap</summary>
+<summary><b>▣ Research modules</b> · accessible text roadmap</summary>
 <br/>
 
 - **Advanced Web Security:** Anti-SQLi · CSRF Defense · Access Control · Secure Architecture
@@ -152,26 +153,19 @@
 ## 06 // System Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nishchayanand-Patil&amp;theme=tokyonight&amp;title_color=A78BFA&amp;text_color=F1F5FF&amp;icon_color=67E8F9&amp;bg_color=0B1020&amp;hide_border=false&amp;border_color=293451&amp;border_radius=8&amp;show_icons=true&amp;include_all_commits=true&amp;count_private=true&amp;ring_color=A78BFA" alt="GitHub account statistics" width="54%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishchayanand-Patil&amp;theme=tokyonight&amp;title_color=A78BFA&amp;text_color=F1F5FF&amp;icon_color=67E8F9&amp;bg_color=0B1020&amp;hide_border=false&amp;border_color=293451&amp;border_radius=8&amp;layout=donut&amp;langs_count=8" alt="Most used programming languages" width="41%" />
-
-  <br/>
-
-  <img src="https://streak-stats.demolab.com/?user=Nishchayanand-Patil&amp;theme=tokyonight&amp;background=0B1020&amp;border=293451&amp;ring=A78BFA&amp;fire=A78BFA&amp;currStreakLabel=A78BFA&amp;sideLabels=67E8F9&amp;currStreakNum=F1F5FF&amp;sideNums=F1F5FF&amp;dates=9CAAC6&amp;border_radius=8" alt="GitHub contribution streak" width="78%" />
+  <img src="assets/github-stats.svg" alt="GitHub account statistics" width="100%" />
+  <img src="assets/github-languages.svg" alt="Public repository programming languages" width="100%" />
+  <img src="assets/github-streak.svg" alt="GitHub contribution streak" width="100%" />
 </div>
 
 ### ▣ Contribution Flow
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nishchayanand-Patil&amp;theme=tokyo-night&amp;bg_color=0B1020&amp;color=A78BFA&amp;line=A78BFA&amp;point=67E8F9&amp;hide_border=false&amp;border_color=293451&amp;area=true&amp;area_color=7C3AED&amp;radius=8" alt="GitHub contribution activity graph" width="100%" />
-  <br/>
-  <!-- Generated by .github/workflows/snake.yml. Run once to create the output branch. -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nishchayanand-Patil/Nishchayanand-Patil/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nishchayanand-Patil/Nishchayanand-Patil/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Nishchayanand-Patil/Nishchayanand-Patil/output/github-snake.svg" alt="Animated snake generated from my GitHub contributions" width="100%" />
-  </picture>
+  <img src="assets/github-activity.svg" alt="GitHub weekly contribution activity graph" width="100%" />
+  <img src="assets/github-snake-dark.svg" alt="Animated snake generated from my GitHub contributions" width="100%" />
 </div>
+
+<sub>Live telemetry refreshes daily via GitHub Actions. <a href="https://github.com/Nishchayanand-Patil">View native GitHub activity</a>.</sub>
 
 ## 07 // Session Archive
 
@@ -182,14 +176,20 @@
 `B.Tech CSE` · `S.B. Jain Institute` · `GATE 2026 CS & DA Qualified`  
 `Nagpur, Maharashtra, India` · `Open for opportunities`
 
-  <a href="https://www.linkedin.com/in/nishchayanand-patil-433254410/"><img src="https://img.shields.io/badge/LinkedIn-0B1020?style=flat-square&amp;labelColor=0B1020&amp;logo=linkedin&amp;logoColor=A78BFA" alt="LinkedIn" /></a>
-  <a href="https://github.com/Nishchayanand-Patil"><img src="https://img.shields.io/badge/GitHub-0B1020?style=flat-square&amp;labelColor=0B1020&amp;logo=github&amp;logoColor=A78BFA" alt="GitHub" /></a>
-  <a href="mailto:nishchay.a.patil@gmail.com"><img src="https://img.shields.io/badge/Email-0B1020?style=flat-square&amp;labelColor=0B1020&amp;logo=gmail&amp;logoColor=A78BFA" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/nishchayanand-patil-433254410/"><img src="assets/badge-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://github.com/Nishchayanand-Patil"><img src="assets/badge-github.svg" alt="GitHub" /></a>
+  <a href="mailto:nishchay.a.patil@gmail.com"><img src="assets/badge-email.svg" alt="Email" /></a>
 
 </div>
 
+### ▣ Developer Quotes
+
+<div align="center">
+  <img src="assets/pixel-quotes.gif" alt="Five rotating developer quotes" width="100%" />
+</div>
+
 <details>
-<summary><b>▣ Developer quotes</b> · session notes</summary>
+<summary><b>▣ Developer quotes</b> · accessible text version</summary>
 <br/>
 
 > The only way to do great work is to love what you do.
