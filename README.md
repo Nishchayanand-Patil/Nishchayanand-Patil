@@ -162,10 +162,10 @@
 
 <div align="center">
   <img src="assets/github-activity.svg" alt="GitHub weekly contribution activity graph" width="100%" />
-  <img src="assets/github-snake-dark.svg" alt="Animated snake generated from my GitHub contributions" width="100%" />
+  <img src="assets/github-snake.gif" alt="Animated snake generated from my GitHub contributions" width="100%" />
 </div>
 
-<sub>Live telemetry refreshes daily via GitHub Actions. <a href="https://github.com/Nishchayanand-Patil">View native GitHub activity</a>.</sub>
+<sub>Live telemetry refreshes daily via GitHub Actions. Until the first successful run, cards show initialization messages. <a href="https://github.com/Nishchayanand-Patil">View native GitHub activity</a>.</sub>
 
 ## 07 // Session Archive
 
